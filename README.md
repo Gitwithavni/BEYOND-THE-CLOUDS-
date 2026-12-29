@@ -1,7 +1,7 @@
 # 🏔️ Beyond The Clouds
 
 A beautiful mountain escape landing page inspired by the breathtaking beauty of snowy mountains and peaceful nature.
-https://github.com/Gitwithavni/BEYOND-THE-CLOUDS-.git
+https://gitwithavni.github.io/BEYOND-THE-CLOUDS-/
 # 🌨️ About The Project
 
 Beyond The Clouds is a simple and aesthetic landing page created using HTML and CSS. It showcases a beautiful mountain background with elegant typography, a dark overlay, and a modern button design.
